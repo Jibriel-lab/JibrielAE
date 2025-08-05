@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halaman HTML Lanjutan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800 p-6">
+
+  <div class="max-w-3xl mx-auto space-y-8">
+
+    <!-- Formulir -->
+    <section class="bg-white p-6 rounded shadow">
+      <h2 class="text-xl font-bold mb-4">Formulir</h2>
+      <form class="space-y-4">
+        <div>
+          <label class="block font-medium">Nama</label>
+          <input type="text" class="w-full p-2 border border-gray-300 rounded" />
+        </div>
+        <div>
+          <label class="block font-medium">Email</label>
+          <input type="email" class="w-full p-2 border border-gray-300 rounded" />
+        </div>
+        <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Kirim</button>
+      </form>
+    </section>
+
+    <!-- Tabel -->
+    <section class="bg-white p-6 rounded shadow">
+      <h2 class="text-xl font-bold mb-4">Tabel</h2>
+      <table class="min-w-full table-auto border border-gray-300">
+        <thead class="bg-gray-200">
+          <tr>
+            <th class="p-2 border">No</th>
+            <th class="p-2 border">Nama</th>
+            <th class="p-2 border">Email</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="p-2 border">1</td>
+            <td class="p-2 border">Andi</td>
+            <td class="p-2 border">andi@email.com</td>
+          </tr>
+          <tr>
+            <td class="p-2 border">2</td>
+            <td class="p-2 border">Budi</td>
+            <td class="p-2 border">budi@email.com</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Video -->
+    <section class="bg-white p-6 rounded shadow">
+      <h2 class="text-xl font-bold mb-4">Video</h2>
+      <video controls class="w-full rounded">
+        <source src="jj ml.mp4" type="video/mp4">
+        Browser Anda tidak mendukung tag video.
+      </video>
+    </section>
+
+    <!-- Audio -->
+    <section class="bg-white p-6 rounded shadow">
+      <h2 class="text-xl font-bold mb-4">Audio</h2>
+      <audio controls class="w-full">
+        <source src="kunti.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung tag audio.
+      </audio>
+    </section>
+
+    <!-- Iframe -->
+    <section class="bg-white p-6 rounded shadow">
+      <h2 class="text-xl font-bold mb-4">Iframe Wikipedia</h2>
+      <iframe 
+        src="https://id.wikipedia.org/wiki/Halaman_Utama" 
+        class="w-full h-64 border rounded" 
+        loading="lazy">
+          
+      </iframe>
+    </section>
+    <!-- Footer -->
+  <footer class="text-center text-sm text-gray-500 mt-8">
+    &copy; 2025 Jibriel. All XII RPL.
+  </footer>
+  
+
+  </div>
+
+</body>
+</html>
